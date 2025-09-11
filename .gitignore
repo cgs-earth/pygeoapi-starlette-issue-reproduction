@@ -1,0 +1,3 @@
+local.openapi.yml
+.venv/
+__pycache__/

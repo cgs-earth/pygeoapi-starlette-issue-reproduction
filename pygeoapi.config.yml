@@ -1,0 +1,59 @@
+server:
+  bind:
+    host: localhost # change to your hostname if running your own instance
+    port: 5005
+  url: ${PYGEOAPI_URL:-http://localhost:5005} #change to host URL  if running your own instance
+  mimetype: application/json; charset=UTF-8
+  encoding: utf-8
+  gzip: true
+  language: en-US
+  cors: true
+  pretty_print: true
+  limits:
+    default_items: 1825 # 5 Years
+    max_items: 10950 # 30 Years
+  map:
+    url: https://tile.openstreetmap.org/{z}/{x}/{y}.png
+    attribution: '<a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a>'
+
+logging:
+  level: ${PYGEOAPI_LOGLEVEL:-ERROR}
+
+metadata:
+  identification:
+    title: Test Starlette
+    description: The test endpoint shows a starlette error
+    keywords_type: theme
+    terms_of_service: https://opensource.org/license/MIT
+    keywords:
+      - test
+    url: test
+  contact: 
+    name: test
+    email: test
+    url: test
+  license:
+    name: MIT License
+    url: https://opensource.org/license/MIT
+  provider:
+    name: Internet of Water
+    url: https://github.com/internetofwater/WWDH
+
+resources:
+  test:
+    type: collection
+    title: Test collection to show starlette error
+    description: Test
+    provider-name:
+      - Test
+    keywords:
+      - test
+    extents:
+      spatial:
+        bbox: [-164.92472, 32.92342, -103.78758, 70.28062]
+        crs: http://www.opengis.net/def/crs/OGC/1.3/CRS84
+    providers:
+      - type: feature
+        name: custom_plugin.custom_provider.CustomProvider
+        data: https://zenodo.org/records/5893641
+        title_field: name
