@@ -477,8 +477,8 @@ wheels = [
 
 [[package]]
 name = "pygeoapi"
-version = "0.21.0"
-source = { registry = "https://pypi.org/simple" }
+version = "0.22.dev0"
+source = { git = "https://github.com/cgs-earth/pygeoapi.git?rev=8a515d891259c8475bdc3e6f0ba17a38a71baaef#8a515d891259c8475bdc3e6f0ba17a38a71baaef" }
 dependencies = [
     { name = "babel" },
     { name = "click" },
@@ -498,10 +498,6 @@ dependencies = [
     { name = "shapely" },
     { name = "sqlalchemy" },
     { name = "tinydb" },
-]
-sdist = { url = "https://files.pythonhosted.org/packages/61/06/faf4daa3cb5e61508b50e1020bf20d0cd7f6f2aea11d17c719dd21eea2e2/pygeoapi-0.21.0.tar.gz", hash = "sha256:2f5b07af8c6735e8259a468766821c22909e4c00e0c872dea8767d812164fa6a", size = 322051 }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/f6/62/0cd4a9fba16340fa791648afc72fc8551bfd83fed84ed14a58725fe5054f/pygeoapi-0.21.0-py2.py3-none-any.whl", hash = "sha256:c2b97676cd5a5742eeb38e9608117de66354028a7309e5b026dd6d9a24f487fc", size = 511152 },
 ]
 
 [[package]]
@@ -744,7 +740,7 @@ dependencies = [
 
 [package.metadata]
 requires-dist = [
-    { name = "pygeoapi", specifier = ">=0.21.0" },
+    { name = "pygeoapi", git = "https://github.com/cgs-earth/pygeoapi.git?rev=8a515d891259c8475bdc3e6f0ba17a38a71baaef" },
     { name = "starlette", specifier = ">=0.47.3" },
     { name = "uvicorn", specifier = ">=0.35.0" },
 ]
